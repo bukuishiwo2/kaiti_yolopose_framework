@@ -1,0 +1,4 @@
+method,hits,events,within_1s,adl_false_alarms,adl_false_alarms_per_min,fall_outside_or_extra,median_delay_s
+base,17,24,13,12,4.600638977635783,0,0.5666666666666669
+geometry,18,24,13,15,5.7507987220447285,1,0.5501666666666669
+deployed,6,8,4,1,1.1501597444089455,1,0.8166666666666667

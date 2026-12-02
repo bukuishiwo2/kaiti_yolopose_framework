@@ -1,0 +1,38 @@
+{
+  "scope": "Frozen chapter 3 writing extracts",
+  "inference": {
+    "window_frames": 32,
+    "threshold": 0.6,
+    "confirm_frames": 3,
+    "release_frames": 5,
+    "rgb_replay_fps": 30
+  },
+  "event_metrics": {
+    "fall_matches": 6,
+    "fall_total": 8,
+    "within_1s": 4,
+    "delay_median_s": 0.8166666666666667,
+    "delay_min_s": 0.13300000000000012,
+    "delay_max_s": 1.4333333333333331,
+    "adl_verifications": 1,
+    "adl_total": 6,
+    "targets_present": 7
+  },
+  "frozen_inputs": {
+    "infer_pose_stream.yaml": "15a50e3c70dac7c1e82e8b3de573a477942e3b525cd687f48dcf6df7a54c6c83",
+    "yolo11n-pose.pt": "869e83fcdffdc7371fa4e34cd8e51c838cc729571d1635e5141e3075e9319dc0",
+    "fall_sequence_lstm_urfall_finetune_from_fallvision_sampled.pt": "bca4411d5a75d171e4fbfb09784f719d8099be1622cdeaa5748fd0d675a1a762"
+  },
+  "source_sha256": {
+    "content1_perception_2026-12-02_03/validation_metrics.csv": "7fca53507a0c316744c81e69c716591574dcb7784895bc746523a11b25b8a93b",
+    "content1_perception_2026-12-02_03/validation_per_video.csv": "7d7dc3484c844d2bca4db9294afc087d9677125941988efdc797565e94abfefa",
+    "content1_fusion_2026-12-02_01/trace.jsonl": "9a0d62c9efc5d5077aa74ff646f390d74a29cb6ed1a216823ab21ae831ff0e1a",
+    "content1_fusion_2026-12-02_01/per_video.csv": "471d602d4145356386c6aa8700e1280b204e5ec71d414d66cd984dad7fb6921f",
+    "content1_fusion_2026-12-02_01/summary.json": "e1b95f91506bd17ee636a74e93d96e6aa6d11ec0ba8248f47ce2c645e32aa3d6",
+    "content1_geometry_2026-12-02_01/rgb_features.npz": "72cfe8da1427613da9e4119cbcf56b7eebcf3a0862bc7af24a320b19cb86d8aa",
+    "content1_geometry_2026-12-02_01/summary.json": "ac199361be4a9e8dccd547958b905dfbfd715329888b73f34be7e95b01839e91",
+    "content1_perception_2026-12-02_03/rgbd_pairs.csv": "f33a79192f8bc045733f7528fc9a54d1b5a0c9a5979697b6791911d78c930fdc",
+    "duct_perception_live_2026-12-02/viewer.json": "94f1f7218527c6c1b36509a4fa23c1f7afafa7b7fdfff5fc63cd1e4f0d72d948",
+    "models/fall_sequence_lstm_urfall_finetune_from_fallvision_sampled.history.json": "8d27294a0600c1478e34c36c7662ca20f53cf3f204554904693658fa2d8690d1"
+  }
+}
